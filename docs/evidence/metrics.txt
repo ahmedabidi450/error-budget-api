@@ -1,0 +1,17 @@
+# HELP http_requests_total HTTP requests
+# TYPE http_requests_total counter
+http_requests_total{method="POST",path="/error-budget",status="200"} 708.0
+http_requests_total{method="GET",path="/debug/fail",status="500"} 273.0
+http_requests_total{method="POST",path="/risks/assess",status="200"} 571.0
+http_requests_total{method="GET",path="unmatched",status="404"} 73.0
+http_requests_total{method="POST",path="/error-budget",status="422"} 63.0
+# HELP http_request_duration_seconds HTTP request duration
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_count{method="POST",path="/error-budget"} 771.0
+http_request_duration_seconds_sum{method="POST",path="/error-budget"} 7.3988771807344165
+http_request_duration_seconds_count{method="GET",path="/debug/fail"} 273.0
+http_request_duration_seconds_sum{method="GET",path="/debug/fail"} 1.2515222170768538
+http_request_duration_seconds_count{method="POST",path="/risks/assess"} 571.0
+http_request_duration_seconds_sum{method="POST",path="/risks/assess"} 5.736781811967376
+http_request_duration_seconds_count{method="GET",path="unmatched"} 73.0
+http_request_duration_seconds_sum{method="GET",path="unmatched"} 0.12699620898638386
