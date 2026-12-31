@@ -1,0 +1,18 @@
+Recorded on 2026-12-31, local kind cluster
+
+Before:
+NAME                       READY   STATUS    RESTARTS   AGE
+slo-api-844fb5cb4f-j6rqj   1/1     Running   0          96s
+slo-api-844fb5cb4f-t522z   1/1     Running   0          105s
+
+$ kubectl -n slo-api delete pod slo-api-844fb5cb4f-j6rqj
+pod "slo-api-844fb5cb4f-j6rqj" deleted from slo-api namespace
+
+After (j6rqj was replaced by 247cq):
+NAME                       READY   STATUS    RESTARTS   AGE
+slo-api-844fb5cb4f-247cq   1/1     Running   0          12s
+slo-api-844fb5cb4f-t522z   1/1     Running   0          117s
+
+PodDisruptionBudget:
+NAME                                 MIN AVAILABLE   MAX UNAVAILABLE   ALLOWED DISRUPTIONS   AGE
+poddisruptionbudget.policy/slo-api   1               N/A               1                     22s

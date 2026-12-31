@@ -1,0 +1,15 @@
+Rolling restart under traffic, recorded on 2026-12-31 in the local kind cluster
+
+Method: a pod inside the cluster sends requests to the Service for 32 seconds (4 threads,
+a new connection for each request) while "kubectl -n slo-api rollout restart deployment/slo-api"
+replaces the two replicas. For the first two runs, the preStop pause was removed from the Deployment.
+Then k8s/deployment.yaml was applied again.
+
+                                 requests   failed
+Without the preStop pause, run 1     1033        8   (connection refused)
+Without the preStop pause, run 2     1013        8   (connection refused)
+With the 5-second pause, run 1       1006        0
+With the 5-second pause, run 2       1078        0
+
+Total without the pause: 16 of 2046 failed
+Total with the pause:     0 of 2084 failed
