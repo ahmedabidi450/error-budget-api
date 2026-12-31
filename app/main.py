@@ -54,7 +54,7 @@ def assess_risks(body: RiskAssessmentRequest) -> dict:
     return {
         "bad_minutes_per_year": round(total, 2),
         "yearly_budget_minutes": round(budget, 2),
-        "within_budget": total <= budget,
+        "within_budget": round(total, 2) <= round(budget, 2),  # float noise: 525.6 vs 525.5999999999422
     }
 
 

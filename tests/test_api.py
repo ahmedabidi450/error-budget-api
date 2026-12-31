@@ -49,6 +49,14 @@ def test_risks_over_budget():
     assert response.json()["within_budget"] is False  # 210 > 52.56
 
 
+@pytest.mark.parametrize(("slo", "minutes"), [(99.9, 525.6), (99.95, 262.8), (90, 52560)])
+def test_risks_exactly_equal_to_the_budget(slo, minutes):
+    risk = {**RISK, "ttd_minutes": 0, "ttr_minutes": minutes, "frequency_per_year": 1, "users_affected_percent": 100}
+    data = client.post("/risks/assess", json={"slo_percent": slo, "risks": [risk]}).json()
+    assert data["bad_minutes_per_year"] == data["yearly_budget_minutes"]
+    assert data["within_budget"] is True
+
+
 def test_risks_empty_list_is_422():
     assert client.post("/risks/assess", json={"slo_percent": 99.9, "risks": []}).status_code == 422
 
