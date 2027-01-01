@@ -77,8 +77,8 @@ Raised by the 'Alert on HTTP Response Code Error' script
   * Attack: ``
   * Evidence: `404`
   * Other Info: ``
-* URL: http://localhost:8080/2440963202119700402
-  * Node Name: `http://localhost:8080/2440963202119700402`
+* URL: http://localhost:8080/5664914630648841819
+  * Node Name: `http://localhost:8080/5664914630648841819`
   * Method: `GET`
   * Parameter: ``
   * Attack: ``
@@ -105,8 +105,8 @@ Raised by the 'Alert on HTTP Response Code Error' script
   * Attack: ``
   * Evidence: `404`
   * Other Info: ``
-* URL: http://localhost:8080/risks/3492702689176884960
-  * Node Name: `http://localhost:8080/risks/3492702689176884960`
+* URL: http://localhost:8080/risks/3666437565002236417
+  * Node Name: `http://localhost:8080/risks/3666437565002236417`
   * Method: `GET`
   * Parameter: ``
   * Attack: ``
