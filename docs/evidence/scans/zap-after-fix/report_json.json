@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Fri, 25 Dec 2026 15:38:01",
-	"created": "2026-12-25T15:38:01.384140683Z",
+	"@generated": "Thu, 31 Dec 2026 22:44:14",
+	"created": "2026-12-31T22:44:14.982505952Z",
 	"insights":[
 		{
 			"level": "Medium",
@@ -100,8 +100,8 @@
 						},
 						{
 							"id": "0",
-							"uri": "http://localhost:8080/2440963202119700402",
-							"nodeName": "http:\/\/localhost:8080\/2440963202119700402",
+							"uri": "http://localhost:8080/5664914630648841819",
+							"nodeName": "http:\/\/localhost:8080\/5664914630648841819",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -109,7 +109,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "879",
+							"id": "880",
 							"uri": "http://localhost:8080/actuator/health",
 							"nodeName": "http:\/\/localhost:8080\/actuator\/health",
 							"method": "GET",
@@ -119,7 +119,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "5",
+							"id": "3",
 							"uri": "http://localhost:8080/risks",
 							"nodeName": "http:\/\/localhost:8080\/risks",
 							"method": "GET",
@@ -140,8 +140,8 @@
 						},
 						{
 							"id": "1",
-							"uri": "http://localhost:8080/risks/3492702689176884960",
-							"nodeName": "http:\/\/localhost:8080\/risks\/3492702689176884960",
+							"uri": "http://localhost:8080/risks/3666437565002236417",
+							"nodeName": "http:\/\/localhost:8080\/risks\/3666437565002236417",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -149,7 +149,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "550",
+							"id": "548",
 							"uri": "http://localhost:8080/computeMetadata/v1/",
 							"nodeName": "http:\/\/localhost:8080\/computeMetadata\/v1\/ ()({slo_percent,period_days})",
 							"method": "POST",
@@ -159,7 +159,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "3",
+							"id": "4",
 							"uri": "http://localhost:8080/error-budget",
 							"nodeName": "http:\/\/localhost:8080\/error-budget ()({slo_percent,period_days})",
 							"method": "POST",
@@ -179,7 +179,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "575",
+							"id": "567",
 							"uri": "http://localhost:8080/metadata/instance",
 							"nodeName": "http:\/\/localhost:8080\/metadata\/instance ()({slo_percent,period_days})",
 							"method": "POST",
@@ -189,7 +189,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "578",
+							"id": "571",
 							"uri": "http://localhost:8080/metadata/v1",
 							"nodeName": "http:\/\/localhost:8080\/metadata\/v1 ()({slo_percent,period_days})",
 							"method": "POST",
@@ -199,7 +199,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "558",
+							"id": "553",
 							"uri": "http://localhost:8080/opc/v1/instance/",
 							"nodeName": "http:\/\/localhost:8080\/opc\/v1\/instance\/ ()({slo_percent,period_days})",
 							"method": "POST",
@@ -209,7 +209,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "564",
+							"id": "557",
 							"uri": "http://localhost:8080/opc/v2/instance/",
 							"nodeName": "http:\/\/localhost:8080\/opc\/v2\/instance\/ ()({slo_percent,period_days})",
 							"method": "POST",
@@ -219,7 +219,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "580",
+							"id": "574",
 							"uri": "http://localhost:8080/openstack/latest/meta_data.json",
 							"nodeName": "http:\/\/localhost:8080\/openstack\/latest\/meta_data.json ()({slo_percent,period_days})",
 							"method": "POST",
@@ -229,7 +229,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "4",
+							"id": "5",
 							"uri": "http://localhost:8080/risks/assess",
 							"nodeName": "http:\/\/localhost:8080\/risks\/assess ()({slo_percent,risks:[{name,ttd_minutes,ttr_minutes,frequency_per_year,users_affected_percent}]})",
 							"method": "POST",
@@ -259,7 +259,7 @@
 					"desc": "<p>Specifies how and where the data would be used. For instance, if the value is audio, then the requested resource must be audio data and not any other type of resource.</p>",
 					"instances":[ 
 						{
-							"id": "103",
+							"id": "38",
 							"uri": "http://localhost:8080/openapi.json",
 							"nodeName": "http:\/\/localhost:8080\/openapi.json",
 							"method": "GET",
@@ -269,7 +269,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "97",
+							"id": "20",
 							"uri": "http://localhost:8080/readyz",
 							"nodeName": "http:\/\/localhost:8080\/readyz",
 							"method": "GET",
@@ -279,7 +279,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "94",
+							"id": "27",
 							"uri": "http://localhost:8080/error-budget",
 							"nodeName": "http:\/\/localhost:8080\/error-budget ()({slo_percent,period_days})",
 							"method": "POST",
@@ -289,7 +289,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "99",
+							"id": "31",
 							"uri": "http://localhost:8080/risks/assess",
 							"nodeName": "http:\/\/localhost:8080\/risks\/assess ()({slo_percent,risks:[{name,ttd_minutes,ttr_minutes,frequency_per_year,users_affected_percent}]})",
 							"method": "POST",
@@ -319,7 +319,7 @@
 					"desc": "<p>Allows to differentiate between requests for navigating between HTML pages and requests for loading resources like images, audio etc.</p>",
 					"instances":[ 
 						{
-							"id": "101",
+							"id": "37",
 							"uri": "http://localhost:8080/openapi.json",
 							"nodeName": "http:\/\/localhost:8080\/openapi.json",
 							"method": "GET",
@@ -329,7 +329,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "90",
+							"id": "19",
 							"uri": "http://localhost:8080/readyz",
 							"nodeName": "http:\/\/localhost:8080\/readyz",
 							"method": "GET",
@@ -339,7 +339,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "93",
+							"id": "21",
 							"uri": "http://localhost:8080/error-budget",
 							"nodeName": "http:\/\/localhost:8080\/error-budget ()({slo_percent,period_days})",
 							"method": "POST",
@@ -349,7 +349,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "95",
+							"id": "28",
 							"uri": "http://localhost:8080/risks/assess",
 							"nodeName": "http:\/\/localhost:8080\/risks\/assess ()({slo_percent,risks:[{name,ttd_minutes,ttr_minutes,frequency_per_year,users_affected_percent}]})",
 							"method": "POST",
@@ -379,7 +379,7 @@
 					"desc": "<p>Specifies the relationship between request initiator's origin and target's origin.</p>",
 					"instances":[ 
 						{
-							"id": "96",
+							"id": "35",
 							"uri": "http://localhost:8080/openapi.json",
 							"nodeName": "http:\/\/localhost:8080\/openapi.json",
 							"method": "GET",
@@ -389,7 +389,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "88",
+							"id": "17",
 							"uri": "http://localhost:8080/readyz",
 							"nodeName": "http:\/\/localhost:8080\/readyz",
 							"method": "GET",
@@ -399,7 +399,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "89",
+							"id": "14",
 							"uri": "http://localhost:8080/error-budget",
 							"nodeName": "http:\/\/localhost:8080\/error-budget ()({slo_percent,period_days})",
 							"method": "POST",
@@ -409,7 +409,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "92",
+							"id": "26",
 							"uri": "http://localhost:8080/risks/assess",
 							"nodeName": "http:\/\/localhost:8080\/risks\/assess ()({slo_percent,risks:[{name,ttd_minutes,ttr_minutes,frequency_per_year,users_affected_percent}]})",
 							"method": "POST",
@@ -439,7 +439,7 @@
 					"desc": "<p>Specifies if a navigation request was initiated by a user.</p>",
 					"instances":[ 
 						{
-							"id": "109",
+							"id": "40",
 							"uri": "http://localhost:8080/openapi.json",
 							"nodeName": "http:\/\/localhost:8080\/openapi.json",
 							"method": "GET",
@@ -449,7 +449,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "100",
+							"id": "25",
 							"uri": "http://localhost:8080/readyz",
 							"nodeName": "http:\/\/localhost:8080\/readyz",
 							"method": "GET",
@@ -459,7 +459,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "104",
+							"id": "29",
 							"uri": "http://localhost:8080/error-budget",
 							"nodeName": "http:\/\/localhost:8080\/error-budget ()({slo_percent,period_days})",
 							"method": "POST",
@@ -469,7 +469,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "106",
+							"id": "34",
 							"uri": "http://localhost:8080/risks/assess",
 							"nodeName": "http:\/\/localhost:8080\/risks\/assess ()({slo_percent,risks:[{name,ttd_minutes,ttr_minutes,frequency_per_year,users_affected_percent}]})",
 							"method": "POST",
@@ -499,7 +499,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "117",
+							"id": "41",
 							"uri": "http://localhost:8080/healthz",
 							"nodeName": "http:\/\/localhost:8080\/healthz",
 							"method": "GET",
@@ -509,7 +509,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "87",
+							"id": "22",
 							"uri": "http://localhost:8080/openapi.json",
 							"nodeName": "http:\/\/localhost:8080\/openapi.json",
 							"method": "GET",
@@ -519,7 +519,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "82",
+							"id": "13",
 							"uri": "http://localhost:8080/readyz",
 							"nodeName": "http:\/\/localhost:8080\/readyz",
 							"method": "GET",
@@ -529,7 +529,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "81",
+							"id": "11",
 							"uri": "http://localhost:8080/error-budget",
 							"nodeName": "http:\/\/localhost:8080\/error-budget ()({slo_percent,period_days})",
 							"method": "POST",
@@ -539,7 +539,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "83",
+							"id": "15",
 							"uri": "http://localhost:8080/risks/assess",
 							"nodeName": "http:\/\/localhost:8080\/risks\/assess ()({slo_percent,risks:[{name,ttd_minutes,ttr_minutes,frequency_per_year,users_affected_percent}]})",
 							"method": "POST",
